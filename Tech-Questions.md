@@ -1,0 +1,1 @@
+- 새 글 작성 후 card rerender를 새로운 variable를 쓰지 않고 하는 방법이 있을까요?
